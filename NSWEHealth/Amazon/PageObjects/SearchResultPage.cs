@@ -25,6 +25,9 @@ namespace NSWEHealth.Amazon.PageObjects
         protected IWebElement? ChkBoxDisplayTechOled =>
             _webHelper.InitialiseDynamicWebElement(LocatorType.CssSelector,
                 "[aria-label*='OLED'] input+i");
+        protected IWebElement? ChkBoxDisplayTechlcd =>
+            _webHelper.InitialiseDynamicWebElement(LocatorType.CssSelector,
+                "[aria-label*='LCD'] input+i");
         protected IWebElement? ChkBoxDisplayRes4K =>
             _webHelper.InitialiseDynamicWebElement(LocatorType.CssSelector,
                 "[aria-label*='4K/Ultra'] input+i");
@@ -72,6 +75,7 @@ namespace NSWEHealth.Amazon.PageObjects
             var displayTechElement = displayTech switch
             {
                 AmazonTestConstant.DisplayTech.OLED => ChkBoxDisplayTechOled,
+                AmazonTestConstant.DisplayTech.LCD => ChkBoxDisplayTechlcd,
                 _ => null
             };
             _webHelper?.PerformWebDriverAction(displayTechElement, WebDriverAction.Click);

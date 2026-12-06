@@ -146,7 +146,7 @@ this.FeatureBackground();
  testRunner.And("I select filter for \'DisplayResolution\' as \'1080p/Full HD\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 15
- testRunner.And("I select filter for \'DisplayTech\' as \'OLED\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
+ testRunner.And("I select filter for \'DisplayTech\' as \'LCD\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 16
  testRunner.Then("I verify all the filter checkboxes are checked", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
@@ -186,7 +186,7 @@ this.FeatureBackground();
  testRunner.And("I select filter for \'DisplayResolution\' as \'1080p/Full HD\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 22
- testRunner.And("I select filter for \'DisplayTech\' as \'OLED\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
+ testRunner.And("I select filter for \'DisplayTech\' as \'LCD\'", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 23
  testRunner.And("I sort the result by price low to high", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
